@@ -1,0 +1,23 @@
+[
+  {
+    "nombre": "Carlos Mendoza",
+    "telefono": "0987654321",
+    "email": "carlos.mendoza@mail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "nombre": "Elena Rostova",
+    "telefono": "+7911234567",
+    "email": "elena.ros@mail.ru",
+    "categoria": "Amigos",
+    "favorito": false
+  },
+  {
+    "nombre": "John Doe",
+    "telefono": "15550199",
+    "email": "john.doe@work.com",
+    "categoria": "Otro",
+    "favorito": false
+  }
+]
